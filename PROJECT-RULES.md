@@ -1,5 +1,10 @@
 # قوانین اجرایی خودبسندهٔ پروژه — CURRENT snapshot 2026-10-20
 
+## CURRENT — DJMRN-DIRECT-DELIVERY-20261206
+
+Apply the shared owner rule in the repository-root AGENTS.md and canonical Notion POM/TGAI. Direct development and installation in the existing intended environment; no artificial lab or blanket isolation prerequisite, duplicate product, preliminary/repeated/synthetic experiment or independent benchmark gate merely to proceed. After a completed capability or installation, one focused real functional acceptance in the intended environment; fix actual problems and resume that operation as needed. This takes precedence over conflicting older execution cadence and blanket lab/isolation directions. Preserve evidence, test source, actual status and nonconflicting requirements. No false PASS, no automatic stage promotion, no removal of necessary security, authentication, permissions, data or approval/cost controls. Docker/VM/venv only when actually required by the product or safe authorized operation, not a preliminary lab. Host RAM emergency-only 200 MiB rule unchanged.
+
+
 این فایل برای همهٔ گفتگوها، مدل‌ها، دستیارها و Work خواندنی و لازم‌الاتباع در **همین پروژه** است. اینجا خلاصهٔ کارکردی قواعد DJMRN نگهداری می‌شود تا بازیابی از GitHub به‌تنهایی ممکن باشد. متن بلند سیاست‌های مشترک در [Operating Memory](https://app.notion.com/p/3edc8c684690814a9707cb880534f462) و [Tool Governance](https://app.notion.com/p/3edc8c68469081cc90abdd5183f1bdb1) قرار دارد؛ تغییرات جدید حاکمیتی اگر به این پروژه مربوط باشند باید در همین فایل نیز به‌صورت بررسی‌شده منعکس شوند، نه دو حقیقت متناقض.
 
 ## 2026-10-21 — Work research now requires THREE actual sources (user directive)
